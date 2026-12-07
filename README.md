@@ -29,7 +29,7 @@ Pin the module to a release tag:
 
 ```hcl
 module "multi_tenant_config" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-multi-tenant-config.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-multi-tenant-config.git?ref=v2.0.0"
 
   # required inputs
   environment  = "..."
@@ -43,7 +43,7 @@ All inputs and outputs are listed in the generated reference below ([Inputs](#in
 
 ```hcl
 module "config" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-multi-tenant-config.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-multi-tenant-config.git?ref=v2.0.0"
   
   environment    = "prod"
   location       = "East US"
@@ -70,7 +70,7 @@ module "key_vault" {
 
 ```hcl
 module "config" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-multi-tenant-config.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-multi-tenant-config.git?ref=v2.0.0"
   
   environment    = "prod"
   location       = "East US"
@@ -115,7 +115,7 @@ module "config" {
 
 ```hcl
 module "config" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-multi-tenant-config.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-multi-tenant-config.git?ref=v2.0.0"
   
   environment    = "prod"
   location       = "East US"
@@ -177,16 +177,16 @@ This module is part of the AIRCLOUD Azure Infrastructure Platform.
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.0 |
-| <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | ~> 4.0 |
+| <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | ~> 5.0 |
 | <a name="requirement_null"></a> [null](#requirement\_null) | ~> 3.0 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
-| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | 4.81.0 |
+| ---- | ------- |
+| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | 5.16.0 |
 | <a name="provider_null"></a> [null](#provider\_null) | 3.3.2 |
 
 ## Modules
@@ -196,7 +196,7 @@ No modules.
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [null_resource.validation](https://registry.terraform.io/providers/hashicorp/null/latest/docs/resources/resource) | resource |
 | [azurerm_client_config.current](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/data-sources/client_config) | data source |
 | [azurerm_subscription.current](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/data-sources/subscription) | data source |
@@ -204,7 +204,7 @@ No modules.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_action_group_id"></a> [action\_group\_id](#input\_action\_group\_id) | Action Group ID for alerts | `string` | `null` | no |
 | <a name="input_additional_tags"></a> [additional\_tags](#input\_additional\_tags) | Additional tags to apply to all resources | `map(string)` | `{}` | no |
 | <a name="input_compliance_level"></a> [compliance\_level](#input\_compliance\_level) | Compliance level (Standard, High, Critical) | `string` | `"Standard"` | no |
@@ -233,7 +233,7 @@ No modules.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_all_tenant_configs"></a> [all\_tenant\_configs](#output\_all\_tenant\_configs) | All tenant configurations (for multi-tenant deployments) |
 | <a name="output_client_config"></a> [client\_config](#output\_client\_config) | Current client configuration |
 | <a name="output_common_tags"></a> [common\_tags](#output\_common\_tags) | Common tags to be applied to all resources |

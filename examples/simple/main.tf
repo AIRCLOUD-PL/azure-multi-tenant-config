@@ -2,7 +2,6 @@
 module "example" {
   source = "../.."
 
-  # Add basic required variables here
-  # name = "example"
-  # location = "East US"
+  environment  = "dev"
+  project_name = "sample-app"
 }
